@@ -90,6 +90,7 @@ const links = {
     "shanpes": "https://cdn.discordapp.com/attachments/469490857716875285/811265715758956544/unknown.png",
     "tileback": "https://cdn.discordapp.com/attachments/202201840887136256/846648127720521748/Scr20210525150636.gif",
     "ryuuiisou": "https://cdn.discordapp.com/attachments/656638097890738197/1012815073531670559/path8154.png",
+	"nochiitoi": "https://cdn.discordapp.com/attachments/629737480803057685/1587175108156334255/no-chiitoi.png?ex=6b33fb82&is=6b32aa02&hm=8b9b2dc2255f8d76ee5804400ed25057303837452b53a9260488656f6c8a346c&",
 }
 
 const aliases = {
